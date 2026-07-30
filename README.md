@@ -1,0 +1,13 @@
+# data analytics repository
+
+hello there! this repository contains my previous and current projects in data engineering, data science, and data analytics.
+
+most projects cover parts of the usual data workflow, such as data cleaning, preparation, visualization, and analysis. each project is based on a different dataset, problem, and set of tools.
+
+## projects
+| project | focus | tools | status |
+| ------- | ----- | ----- | ------ |
+| [Jollibee Profitability & Growth Analysis][./jollibee-profitability-growth-analysis/) | Data preparation, descriptive analysis, profitability, and growth trends | Excel, Python, Pandas, Jupyter Notebook | Completed
+
+## notes
+the datasets and findings in these projects are for academic and portfolio purposes only. any conclusions are based on the available data and should not be treated as official business reporting.
