@@ -7,7 +7,7 @@ most projects cover parts of the usual data workflow, such as data cleaning, pre
 ## projects
 | project | focus | tools | status |
 | ------- | ----- | ----- | ------ |
-| [Jollibee Profitability & Growth Analysis](https://github.com/dayview/data-analytics-projects/blob/main/jfc_data_preparation.ipynb)) | Data preparation, descriptive analysis, profitability, and growth trends | Excel, Python, Pandas, Jupyter Notebook | Completed
+| [Jollibee Profitability & Growth Analysis](https://github.com/dayview/data-analytics-projects/blob/main/jfc_data_preparation.ipynb) | Data preparation, descriptive analysis, profitability, and growth trends | Excel, Python, Pandas, Jupyter Notebook | Completed
 
 ## notes
 the datasets and findings in these projects are for academic and portfolio purposes only. any conclusions are based on the available data and should not be treated as official business reporting.
