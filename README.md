@@ -7,7 +7,7 @@ most projects cover parts of the usual data workflow, such as data cleaning, pre
 ## projects
 | project | focus | tools | status |
 | ------- | ----- | ----- | ------ |
-| [JFC Group Revenue, Growth, and Operational Performance Dashboard](https://github.com/dayview/data-analytics-projects/blob/main/jfc_data_preparation.ipynb) | Data preparation, descriptive analysis, profitability, and growth trends | Excel, Python, Pandas, Jupyter Notebook | Completed
+| [JFC Group Revenue, Growth, and Operational Performance Analysis](https://github.com/dayview/data-analytics-projects/blob/main/jfc_data_preparation.ipynb) | Data preparation, descriptive analysis, profitability, and growth trends | Excel, Python, Pandas, Jupyter Notebook | Completed
 | [Video Game Sales Analysis](https://github.com/dayview/data-analytics-projects/blob/main/video_game_sales_analysis.ipynb) | Data quality checks, SQL querying, review score comparisons, and platform and publisher shipment trends | Python, Pandas, PandasSQL, Matplotlib, Seaborn, Jupyter Notebook | Completed |
 
 ## notes
